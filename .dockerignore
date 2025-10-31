@@ -1,0 +1,13 @@
+.git
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+.ms-playwright/
+allure-report/
+allure-results/
+playwright-report/
+test-results/
+videos/
+traces/
